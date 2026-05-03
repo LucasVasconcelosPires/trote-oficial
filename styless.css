@@ -1,0 +1,696 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* MENU */
+.menu {
+    background-color: #0f172a;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.menu-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.lista {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.lista a {
+    color: #cbd5f5;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.lista a:hover {
+    color: #60a5fa;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cabecalho-logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.cabecalho h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.cabecalho h2 {
+    font-size: 18px;
+    font-weight: normal;
+    opacity: 0.85;
+}
+
+/* CONTEÚDO */
+.principal {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.principal section {
+    margin-bottom: 40px;
+}
+
+h3 {
+    font-size: 24px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* PILARES */
+.pilares-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.pilar {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* CARDS IMPORTANTES */
+.importante {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-meta {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card-meta h4 {
+    margin-bottom: 10px;
+}
+
+/* RECOMPENSAS */
+.recompensas ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.recompensas li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 5px solid #1e3a8a;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* BOTÕES (caso você use depois) */
+button, .btn {
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .menu-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .lista {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cabecalho h1 {
+        font-size: 28px;
+    }
+
+    .pilares-container,
+    .importante {
+        flex-direction: column;
+    }
+    .cabecalho-logo {
+    width: 200px; /* aumentei aqui */
+    max-width: 100%;
+    border-radius: 12px;
+    padding: 6px;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    margin-bottom: 20px;
+    }
+}
+/* INTRODUÇÃO */
+.texto-introducao {
+    background: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+/* LISTA DE VALORES */
+.lista-valores {
+    list-style: none;
+    margin-top: 15px;
+    padding: 0;
+}
+
+.lista-valores li {
+    background: white;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #1e3a8a;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+/* leve destaque ao passar o mouse (bem sutil e elegante) */
+.lista-valores li:hover {
+    transform: translateX(5px);
+}
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+td {
+    padding: 20px;
+    vertical-align: top;
+}
+
+/* LISTA DE PROVAS */
+.provas_etapa {
+    list-style: none;
+    padding: 0;
+}
+
+.provas_etapa li {
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f8fafc;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.provas_etapa li:hover {
+    background: #e2e8f0;
+}
+
+/* COLUNA ENCERRAMENTO */
+.encerramento {
+    border-left: 2px solid #e5e7eb;
+}
+
+/* BLOCO MEMÓRIAS */
+.memorias-acao {
+    margin-top: 40px;
+}
+
+.memorias-acao .card-meta {
+    background: #1e3a8a;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+    display: inline-block;
+}
+/* LISTA KIT (mais destacada) */
+.lista-kit {
+    list-style: none;
+    margin-top: 15px;
+    padding: 0;
+}
+
+.lista-kit li {
+    background: #ecfdf5;
+    border-left: 5px solid #10b981;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+/* TABELA PONTUAÇÃO */
+.lista-pontuacao {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-pontuacao li {
+    margin-bottom: 8px;
+    padding: 8px;
+    background: #f1f5f9;
+    border-radius: 6px;
+}
+
+/* SEÇÃO SUPLEMENTOS */
+.suplementos {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* DESTAQUES (leite, regras, etc) */
+.leite {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* SEÇÕES DE PROVAS (organização melhor) */
+.principal section {
+    background: transparent;
+}
+
+/* PROVAS GRANDES (visual mais forte) */
+.principal section h3 {
+    margin-bottom: 10px;
+}
+
+/* MEMÓRIAS / AÇÃO SOCIAL (já existe, mas vamos melhorar) */
+.memorias-acao {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* SEPARAÇÃO VISUAL ENTRE PROVAS */
+.principal section {
+    margin-bottom: 35px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* REMOVE BORDA DA ÚLTIMA */
+.principal section:last-child {
+    border-bottom: none;
+}
+/* SEÇÕES DE INTEGRAÇÃO (mais destaque geral) */
+.principal section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* TABELA DE AVALIAÇÃO (mais refinada) */
+table {
+    margin-top: 15px;
+}
+
+table td {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* LISTA DO MASCOTE */
+.mascote {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.mascote li {
+    margin-bottom: 8px;
+}
+
+/* TEXTO MAIS DESTACADO */
+.longe {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* BLOCO DE AVISO IMPORTANTE */
+.memorias-acao {
+    background: #1e3a8a;
+    color: black;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+/* AJUSTE DOS DESTAQUES (já usa .leite, só refinando) */
+.leite {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* HOVER SUAVE (mantendo padrão do site) */
+.mascote li:hover {
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+/* RODAPÉ */
+.rodape {
+    background-color: #0f172a;
+    color: #cbd5f5;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    border-top: 3px solid #1e3a8a;
+}
+
+.rodape p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.rodape p:first-child {
+    font-weight: 500;
+    color: #e2e8f0;
+}
+/* CRONOGRAMA - GRID MODERNO */
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* CARD DO EVENTO */
+.evento {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border-top: 4px solid #1e3a8a;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+/* HOVER */
+.evento:hover {
+    transform: translateY(-5px);
+}
+
+/* DATA */
+.evento strong {
+    display: inline-block;
+    background: #1e3a8a;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/* DESCRIÇÃO */
+.evento p {
+    font-size: 14px;
+    color: #374151;
+}
+
+/* LOCAIS */
+.grid-locais {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.unidade {
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.unidade h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+/* CSS CALCULADORA */
+
+/* CONTAINER GERAL */
+.calculadora {
+    margin-top: 30px;
+}
+
+/* FORMULÁRIOS */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #374151;
+}
+
+/* INPUTS E SELECT */
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5f5;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 0 2px rgba(30,58,138,0.2);
+}
+
+/* GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+/* BOTÃO */
+button {
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0f172a;
+    transform: scale(1.05);
+}
+
+/* RESULTADO */
+.resultado-box {
+    margin-top: 20px;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* PRIMEIRA PARTE (metas) */
+.principal section:first-child {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* SEGUNDA PARTE */
+.calculadora {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* TOAST (se você usar no JS depois) */
+#toast-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/*TESTE*/
+
+/*EQUIPES*/
+/* REMOVE ESTILO PADRÃO */
+.lista-de-equipes table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 15px; /* espaço entre linhas */
+    background: transparent;
+}
+
+/* ESCONDE CABEÇALHO (fica mais moderno) */
+.lista-de-equipes thead {
+    display: none;
+}
+
+/* CADA LINHA = CARD */
+.lista-de-equipes tbody tr {
+    background: white;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.lista-de-equipes tbody tr:hover {
+    transform: translateY(-5px);
+}
+
+/* CÉLULAS */
+.lista-de-equipes td {
+    padding: 18px;
+    border: none;
+}
+
+/* PRIMEIRA COLUNA (COR) */
+.lista-de-equipes td:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+/* NOME DO CURSO */
+.lista-de-equipes td:nth-child(2) {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* PROFESSOR */
+.lista-de-equipes td:nth-child(3) {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* CAIXAS DE COR */
+[class^="box-"] {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin: auto;
+}
+
+/* CORES */
+.box-amarela { background: #facc15; }
+.box-cinza { background: #6b7280; }
+.box-laranja { background: #f97316; }
+.box-marrom { background: #78350f; }
+.box-preta { background: #111827; }
+.box-rosa { background: #ec4899; }
+.box-roxa { background: #7c3aed; }
+.box-verde { background: #22c55e; }
+.box-vermelha { background: #ef4444; }
+
+/* DETALHE LATERAL COLORIDO (efeito premium) */
+.lista-de-equipes tbody tr td:first-child::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    border-radius: 10px 0 0 10px;
+}
+
+/* CORES NA BORDA */
+.box-amarela::before { background: #facc15; }
+.box-cinza::before { background: #6b7280; }
+.box-laranja::before { background: #f97316; }
+.box-marrom::before { background: #78350f; }
+.box-preta::before { background: #111827; }
+.box-rosa::before { background: #ec4899; }
+.box-roxa::before { background: #7c3aed; }
+.box-verde::before { background: #22c55e; }
+.box-vermelha::before { background: #ef4444; }
+/*TESTE*/
